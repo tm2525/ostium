@@ -1,0 +1,19 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=theme-color content="#10191f"><title>Ostium · Operative atlas</title><link rel=manifest href=app.webmanifest><link rel=icon href=ostium.svg>
+<script>if(/^#(explore|operate|measure|imaging|physiology|learn|cases)$/.test(location.hash))location.replace('studio.html'+location.hash);if(/^#(plate-|library|operations|study)/.test(location.hash))location.replace('plates.html'+location.hash)</script>
+<link rel=stylesheet href=field.css></head><body>
+<header><a class=brand href="./"><img width=37 height=37 src=ostium.svg alt="">Ostium</a>
+<nav><a href="./" class=current>Atlas</a><a href="skills.html">Skills lab</a><a href="plates.html#library">Plates</a><a href="reconstruction.html">Reconstruction</a><a href="round.html">Case prep</a><a href="round.html#viva">Viva</a></nav>
+<a class=compactlab href="skills.html">Lab</a><button id=theatre>Theatre</button><button id=search><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg>Search <span>atlas</span><kbd>/</kbd></button>
+<button id=menu aria-label="All tools"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></header>
+<main>
+<aside id=outline><div class=pad><small>Operating list</small><button id=choose>Browse all topics <span>⌄</span></button><div id=title></div></div><div id=steps></div><div class=base><button id=fields>Focused dissections <b>22</b></button><button id=saved>Saved views <b>0</b></button></div></aside>
+<section id=stage>
+<div id=bar><button id=list>☰　Topics</button><div id=bread></div><button id=star aria-label="Save this step">☆</button></div>
+<div id=viewport><div id=square><canvas width=770 height=770 aria-label="Rotatable 3D teaching model"></canvas></div><svg id=leaders></svg><div id=tags></div><div id=loading role=status>Preparing the atlas…</div><div id=orient></div><div id=zoom><button id=plus aria-label="Zoom in">+</button><button id=minus aria-label="Zoom out">−</button><button id=reset aria-label="Reset view" title="Reset view">↺</button></div></div>
+<div id=dock><div id=caption></div><div class=tools><button id=angle>View ⌄</button><button id=labels>Labels</button><button id=reveal>Reveal</button><button id=isolate>Isolate</button><button id=layers>Layers</button><button id=wide aria-label="Expand model" title="Expand model">⛶</button></div></div>
+</section>
+<aside id=reader><div id=tabs></div><article></article><div id=next><button id=prev aria-label="Previous step">←</button><button id=review>Mark reviewed</button><button id=forward class=go>Next →</button></div></aside>
+</main>
+<dialog><div class=head><h2></h2><button id=close aria-label="Close">×</button></div><div id=filters></div><div id=results></div></dialog>
+<div id=toast role=status></div>
+<script type=module src=field.mjs></script></body></html>
