@@ -4489,7 +4489,7 @@
 "n": "Valve at native size",
 "k": "V21",
 "d": "Stented bioprosthesis that fits the native annulus of this model.",
-"q": "Mismatch, moderate=0.65–0.85 cm²/m²|Mismatch, severe=under 0.65 cm²/m²|Lost to a stented sewing ring=5–8 mm of outlet",
+"q": "Aortic PPM (Hahn & Pibarot 2024, Table 1)=Aortic prosthesis–patient mismatch (PPM) assumes a normally functioning valve. Indexed effective orifice area (EOAi, cm²/m²) for BMI below 30 kg/m²: moderate >0.65 to ≤0.85, severe ≤0.65. For BMI ≥30 kg/m²: moderate >0.55 to ≤0.70, severe ≤0.55. Distinguish projected EOAi from measured EOAi, which can be low in low flow. Valve label size alone cannot establish PPM.",
 "x": "K289;R336;H119-121",
 "col": "pros",
 "src": "M",
@@ -8134,7 +8134,7 @@
 "p": "var",
 "n": "Lesions of the aortic wall",
 "k": "AWL",
-"d": "Rupture at the isthmus, intramural haematoma and penetrating ulcer. Wall layers are drawn thicker than life.",
+"d": "Compare traumatic isthmic injury with intramural haematoma and penetrating atherosclerotic ulcer. Wall thickness is exaggerated in this model.",
 "col": "def",
 "src": "",
 "m": 0
@@ -8455,7 +8455,7 @@
 "p": "ops",
 "n": "Dissection and arch repair",
 "k": "ArchR",
-"d": "Replacement of the ascending aorta and arch with the root, commissures and distal aorta dealt with in one operation.",
+"d": "Compare the extent of ascending and arch replacement. Root involvement, valve competence and the location of the entry tear vary. The model depicts one reconstruction.",
 "col": "graft",
 "src": "",
 "m": 0
@@ -13714,7 +13714,7 @@
 "p": "ops",
 "n": "Repairs after infarction",
 "k": "MI-R",
-"d": "Closing a ruptured septum or free wall, or reshaping a scarred ventricle. The same rule runs through all of them: stitch to living muscle, and leave dead muscle outside the cavity.",
+"d": "Post-infarction septal rupture and free-wall rupture are different lesions. Contrast septal patch repair or infarct exclusion with free-wall repair, where some defects have been treated with sutureless patches. Tissue quality and rupture morphology matter.",
 "col": "pat",
 "src": "",
 "m": 0
@@ -13998,7 +13998,7 @@
 "p": "ops",
 "n": "Heart transplantation",
 "k": "HTx",
-"d": "Orthotopic replacement of the heart. The recipient keeps the back of the left atrium with the pulmonary veins, and then either two caval cuffs, a right atrial cuff or, in the total technique, two islands of pulmonary veins.",
+"d": "Compare the right atrial anastomosis in biatrial orthotopic transplantation with separate caval anastomoses in a bicaval implant. Trace the pulmonary veins into the recipient left atrial cuff in these two techniques.",
 "col": "pat",
 "src": "",
 "m": 0
@@ -14302,7 +14302,7 @@
 "p": "ops",
 "n": "Mechanical circulatory support",
 "k": "MCS",
-"d": "Pumps and cannulae that replace or assist one or both ventricles, and the anatomy that decides where they sit.",
+"d": "Identify the drainage and return sites for each device. Left, right and biventricular support involve different circuits. These drawings do not establish device choice, cannula position or support adequacy.",
 "col": "pros",
 "src": "",
 "m": 0
@@ -14779,7 +14779,7 @@
 "p": "ops",
 "n": "Pulmonary artery operations",
 "k": "PA-op",
-"d": "Acute embolectomy removes loose clot. Endarterectomy for chronic disease strips the scarred lining from the artery wall. The two use nearly the same incisions but a different plane.",
+"d": "Acute pulmonary embolectomy removes embolic material from the lumen. In chronic thromboembolic disease, endarterectomy follows a plane within the vessel wall to remove organised obstructive material.",
 "col": "inc",
 "src": "",
 "m": 0
@@ -14992,7 +14992,7 @@
 "p": "ops",
 "n": "Access, pericardium and trauma",
 "k": "ACC",
-"d": "Getting to the heart safely when tissue planes are lost, when the pericardium is the disease, or when there is no time.",
+"d": "Model collection showing access routes, pericardial anatomy and trauma exposures. Review each scenario separately.",
 "col": "inc",
 "src": "",
 "m": 0
@@ -17433,7 +17433,7 @@
 "p": "var",
 "n": "How hearts differ",
 "k": "VARn",
-"d": "Normal variation, built as real structures on the scanned heart. Each one replaces the standard part in its own tour.",
+"d": "Illustrative anatomical variants on a shared model. Compare each variant with its own source population and imaging or dissection method. The models do not establish prevalence or predict clinical significance.",
 "col": "def",
 "c": "Most are harmless until a cannula, stitch, clamp or catheter meets them. Every frequency is given with the method and the people studied, because autopsy, CT, echo and angiography give different answers.",
 "src": "",
