@@ -53,6 +53,13 @@ if(fibre&&N>500){
  A+=wall?5*ripple+3:1.7*ripple
 }
 if(eye){let rho=((k-N/2)**2+(j-N/2)**2)/(N*N*.25);L*=(1-.56*rho*rho)*Math.max(.68,Math.min(1.28,1+.44*z/eye));A*=1-rho*.68}
+if(view?.studio&&N>500){
+ // Cool reflected highlights over a broad warm wrap light.
+ const sheen=Math.min(1,A/120),diffuse=Math.max(0,1-L)
+ L+=.055*diffuse
+ A+=sheen*sheen*18
+ if(fibre&&!wall){data[4*I]=R*L+14*diffuse+A;data[4*I+1]=G*L+A;data[4*I+2]=B*L+4*sheen+A;data[4*I+3]=255;continue}
+}
 if(heat){
 let q=Math.min(1,(e*heat[ix[i]]+f*heat[ix[i+1]]+g*heat[ix[i+2]])/9)
 data[4*I]=(40+215*Math.min(1,2*q))*L+A;data[4*I+1]=(111+122*Math.sin(q*Math.PI))*L+A;data[4*I+2]=(209-155*q)*L+A;data[4*I+3]=255;continue}

@@ -1,0 +1,534 @@
+[
+  {
+    "group": "Aortic root",
+    "title": "Three levels of the root",
+    "focus": "anna vaj stj rcc lcc ncc",
+    "steps": [
+      "Join the three cusp nadirs to imagine the virtual basal ring.",
+      "Follow the crown of leaflet attachment up to each commissure.",
+      "Compare basal enlargement with widening of the sinotubular junction on long-axis imaging."
+    ],
+    "pitfall": "Treating the crown as a flat suture line hides the interleaflet triangles.",
+    "question": "Can central regurgitation occur with mobile cusps?",
+    "answer": "Yes. Separation of commissures can compromise central coaptation even when the leaflet tissue moves freely.",
+    "sources": [
+      {
+        "title": "Functional anatomy of tricuspid and bicuspid roots",
+        "url": "https://www.annalscts.com/article/view/17021/17780"
+      },
+      {
+        "title": "EACTS/STS · Aortic organ guidelines (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38408364/"
+      }
+    ],
+    "anatomy": "In a three-cusp root, the virtual basal ring passes through the nadirs. The anatomical junction rises above it over the muscular septum. The three commissures reach towards the sinotubular junction."
+  },
+  {
+    "group": "Aortic root",
+    "title": "Reimplantation · deep root limits",
+    "focus": "anna trirn memb his rvout rcc ncc",
+    "steps": [
+      "Look down between the right and non-coronary cusps.",
+      "Rotate outside the root to find the RV outflow tract against the right sinus.",
+      "Trace the right–non triangle to the membranous septum and conduction axis."
+    ],
+    "pitfall": "A uniform depth around the exterior ignores the varying muscular and fibrous relationships.",
+    "question": "Which two hazards constrain deep mobilisation here?",
+    "answer": "The thin outflow wall and the conduction axis near the membranous septum.",
+    "sources": [
+      {
+        "title": "Root reimplantation · technique and video",
+        "url": "https://www.annalscts.com/article/view/16597/16976"
+      },
+      {
+        "title": "Functional anatomy of tricuspid and bicuspid roots",
+        "url": "https://www.annalscts.com/article/view/17021/17780"
+      }
+    ],
+    "anatomy": "The right ventricular outflow tract abuts the right coronary sinus. The right atrial roof limits access near the right–non-coronary triangle, whose base adjoins the membranous septum and penetrating His bundle."
+  },
+  {
+    "group": "Aortic root",
+    "title": "Coronary buttons in a graft",
+    "focus": "lm rcap obut odac stj",
+    "steps": [
+      "Follow each ostium into its proximal artery before considering the graft.",
+      "Compare the mobile length and take-off angle of the two arteries.",
+      "Imagine the graft distended and inspect each route for rotation, tension or folding."
+    ],
+    "pitfall": "A button can appear relaxed in an empty root yet kink with filling.",
+    "question": "Why examine a new regional wall-motion abnormality after root work?",
+    "answer": "Compromised coronary inflow is one possibility. A normal valve appearance alone cannot establish button patency.",
+    "sources": [
+      {
+        "title": "Root reimplantation · technique and video",
+        "url": "https://www.annalscts.com/article/view/16597/16976"
+      },
+      {
+        "title": "EACTS/STS · Aortic organ guidelines (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38408364/"
+      },
+      {
+        "title": "Coronary origins and courses on CT",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4567362/"
+      }
+    ],
+    "anatomy": "The left main usually passes behind the pulmonary trunk before dividing. The right coronary artery turns towards the right atrioventricular groove. Follow each vessel beyond the button to see where its course becomes constrained."
+  },
+  {
+    "group": "Aortic root",
+    "title": "Bicuspid repair · raphe and free edge",
+    "focus": "rcc lcc ncc vrap stj",
+    "steps": [
+      "In the illustrated right–left fusion pattern, identify the fused cusp and its raphe. Other bicuspid phenotypes may have no visible raphe.",
+      "Compare the heights and spacing of the two functional commissures.",
+      "Distinguish tissue restriction at the raphe from free-margin prolapse after root geometry changes."
+    ],
+    "pitfall": "A raphe can resemble a true commissure in one cross-section.",
+    "question": "What distinguishes geometric from effective height?",
+    "answer": "Geometric height is the tissue length along the cusp from nadir to central free margin. Effective height is the perpendicular distance from the basal plane to the central free margin in the closed valve.",
+    "sources": [
+      {
+        "title": "Functional anatomy of tricuspid and bicuspid roots",
+        "url": "https://www.annalscts.com/article/view/17021/17780"
+      },
+      {
+        "title": "Root reimplantation · technique and video",
+        "url": "https://www.annalscts.com/article/view/16597/16976"
+      }
+    ],
+    "anatomy": "In this right–left fusion phenotype, the fused cusp faces the non-coronary cusp. A raphe marks fusion within the cusp. The two functional commissures lie at its ends, where the free margins meet those of the opposing cusp."
+  },
+  {
+    "group": "Arch",
+    "title": "Hemiarch versus total arch",
+    "focus": "arch aot bca lcca lsa aoxhg",
+    "steps": [
+      "Start in the ascending aorta and trace the lesser curve to the isthmus.",
+      "Map the limits of disease against all three head-vessel origins.",
+      "Compare a bevel preserving their origins with a reconstruction that must restore branch inflow."
+    ],
+    "pitfall": "The label hemiarch does not specify the exact distal extent.",
+    "question": "What feature makes isolated hemiarch replacement anatomically incomplete?",
+    "answer": "Disease extending into branch origins or the distal arch can remain beyond the bevel. Strategy also depends on pathology and operative risk.",
+    "sources": [
+      {
+        "title": "EACTS/STS · Aortic organ guidelines (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38408364/"
+      },
+      {
+        "title": "Total arch replacement with stented elephant trunk",
+        "url": "https://www.annalscts.com/article/view/2723/3586"
+      }
+    ],
+    "anatomy": "In the usual three-branch arch, the brachiocephalic, left common carotid and left subclavian arteries arise in sequence along the greater curve. A hemiarch bevel can extend farther distally along the lesser curve while preserving these origins."
+  },
+  {
+    "group": "Arch",
+    "title": "Zone 2 · distal suture line",
+    "focus": "arch lcca lsa dta rln vag",
+    "steps": [
+      "Identify the interval between left common carotid and left subclavian origins.",
+      "Rotate beneath the arch to locate the left recurrent laryngeal loop.",
+      "Trace how the left arm and vertebral circulation would be supplied after moving the distal join proximally."
+    ],
+    "pitfall": "A zone 2 join leaves the left subclavian origin distal to the suture line. Its perfusion depends on how the distal arch is reconstructed.",
+    "question": "Why does exposure affect voice risk?",
+    "answer": "The left recurrent laryngeal nerve turns beneath the arch and can be vulnerable to traction around its undersurface.",
+    "sources": [
+      {
+        "title": "Total arch replacement with stented elephant trunk",
+        "url": "https://www.annalscts.com/article/view/2723/3586"
+      },
+      {
+        "title": "EACTS/STS · Aortic organ guidelines (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38408364/"
+      },
+      {
+        "title": "Zone 2 arch reconstruction",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525865/"
+      }
+    ],
+    "anatomy": "The left vagus crosses the arch. Its recurrent branch loops under the arch close to the ligamentum arteriosum, between the arch and left pulmonary artery, then ascends towards the tracheo-oesophageal groove."
+  },
+  {
+    "group": "Arch",
+    "title": "Cerebral perfusion · two hemispheres",
+    "focus": "bca lcca lsa arch",
+    "steps": [
+      "Trace right carotid inflow through the brachiocephalic trunk.",
+      "Compare a right-sided unilateral circuit with a bilateral circuit that also supplies the left common carotid directly.",
+      "Where available, review cerebral CTA for collateral pathways and compare bilateral cerebral oximetry trends."
+    ],
+    "pitfall": "An arch model cannot show intracranial collateral competence.",
+    "question": "Does stable right cerebral oximetry establish left-sided delivery?",
+    "answer": "No. Contralateral supply depends on collateral anatomy. EACTS/STS supports bilateral monitoring with a defined response to desaturation.",
+    "sources": [
+      {
+        "title": "EACTS/STS · Aortic organ guidelines (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38408364/"
+      }
+    ],
+    "anatomy": "Right-sided inflow via the brachiocephalic trunk reaches the right carotid and subclavian systems. The anterior communicating artery links the anterior cerebral arteries. Vertebral inflow usually comes from the subclavian arteries."
+  },
+  {
+    "group": "Arch",
+    "title": "Frozen elephant trunk · downstream anatomy",
+    "focus": "dta arch lsa aoxfe aoxfs",
+    "steps": [
+      "Separate the surgical arch component from the descending stented segment.",
+      "In dissection, trace true and false lumen continuity on sequential CTA slices.",
+      "Map distal coverage against branch origins and the spinal collateral network."
+    ],
+    "pitfall": "The graft silhouette alone cannot establish visceral perfusion.",
+    "question": "Why review the descending aorta beyond the stent tip?",
+    "answer": "Distal re-entry, false-lumen supply and residual disease can persist after proximal repair.",
+    "sources": [
+      {
+        "title": "EACTS/STS · Aortic organ guidelines (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38408364/"
+      },
+      {
+        "title": "Total arch replacement with stented elephant trunk",
+        "url": "https://www.annalscts.com/article/view/2723/3586"
+      }
+    ],
+    "anatomy": "The stented segment extends beyond the arch into the descending thoracic aorta. Covered intercostal origins can reduce inflow to spinal collaterals. In dissection, branch origins can communicate with the true lumen, false lumen or both."
+  },
+  {
+    "group": "Mitral",
+    "title": "Barlow disease · competing prolapse",
+    "focus": "annm a1 a2 a3 p1 p2 p3",
+    "steps": [
+      "Orient an atrial en face view with the aortic valve superiorly.",
+      "Compare both leaflets segment by segment in several planes.",
+      "Locate the intended coaptation zone and relate it to the septum before comparing repair options."
+    ],
+    "pitfall": "A displaced opposing leaflet can make pathology appear confined to one side.",
+    "question": "Why can an adjacent free edge be an unreliable reference?",
+    "answer": "Diffuse excess tissue and multisegment prolapse can leave no normal neighbouring edge to guide chordal length.",
+    "sources": [
+      {
+        "title": "Barlow disease · operative strategy",
+        "url": "https://www.annalscts.com/article/view/17334/18195"
+      },
+      {
+        "title": "Neochordal reconstruction · illustrated techniques",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9403488/"
+      },
+      {
+        "title": "ESC/EACTS · Valvular heart disease (2025)",
+        "url": "https://academic.oup.com/ejcts/article/67/8/ezaf276/8242828"
+      },
+      {
+        "title": "British Society of Echocardiography · Mitral valve anatomy and assessment",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8495880/"
+      }
+    ],
+    "anatomy": "With the aortic valve at twelve o’clock and the left appendage on the viewer’s left, A1 and P1 lie by the anterolateral commissure. A3 and P3 lie towards the posteromedial commissure. A2 faces P2 centrally."
+  },
+  {
+    "group": "Mitral",
+    "title": "Anterior leaflet · chordal geometry",
+    "focus": "a2 p2 chm alpm pmpm",
+    "steps": [
+      "Trace A2 towards both papillary groups and compare radial directions.",
+      "Compare unsupported free-edge motion with restriction of the leaflet body.",
+      "Relate chordal length to the intended closure plane. Compare systolic motion before and after repair on TOE."
+    ],
+    "pitfall": "Excessively short support can exchange prolapse for restriction.",
+    "question": "Why can annular remodelling change the repair assessment?",
+    "answer": "It changes leaflet relationships. Height, motion and apposition need reassessment in the reconstructed geometry.",
+    "sources": [
+      {
+        "title": "Neochordal reconstruction · illustrated techniques",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9403488/"
+      },
+      {
+        "title": "ESC/EACTS · Valvular heart disease (2025)",
+        "url": "https://academic.oup.com/ejcts/article/67/8/ezaf276/8242828"
+      },
+      {
+        "title": "British Society of Echocardiography · Mitral valve anatomy and assessment",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8495880/"
+      }
+    ],
+    "anatomy": "Both papillary groups support both leaflets. Follow primary chordae to the free margin and secondary chordae to the ventricular leaflet surface. A change in papillary position can alter tethering despite intact marginal support."
+  },
+  {
+    "group": "Mitral",
+    "title": "After repair · systolic anterior motion",
+    "focus": "a2 p2 anna adsam adsac",
+    "steps": [
+      "On long-axis TOE locate the septum, outflow tract and coaptation point.",
+      "Follow the anterior leaflet through systole and compare the posterior leaflet contribution.",
+      "Correlate motion with outflow Doppler and residual mitral regurgitation under recorded loading conditions."
+    ],
+    "pitfall": "An unloaded saline test cannot reproduce dynamic obstruction.",
+    "question": "How can a tall posterior leaflet contribute?",
+    "answer": "It can shift coaptation towards the outflow tract, leaving mobile anterior tissue exposed to systolic flow.",
+    "sources": [
+      {
+        "title": "Systolic anterior motion after repair · morphological analysis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397725/"
+      },
+      {
+        "title": "Barlow disease · operative strategy",
+        "url": "https://www.annalscts.com/article/view/17334/18195"
+      },
+      {
+        "title": "British Society of Echocardiography · Mitral valve anatomy and assessment",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8495880/"
+      }
+    ],
+    "anatomy": "The anterior mitral leaflet forms the posterior boundary of the left ventricular outflow tract opposite the basal septum. An anterior shift of coaptation can leave more leaflet beyond the contact point in the path of ejection."
+  },
+  {
+    "group": "Mitral",
+    "title": "Calcified posterior annulus",
+    "focus": "annm p1 p2 p3 cx cs",
+    "steps": [
+      "Trace the atrioventricular groove from the lateral commissure towards P3.",
+      "Map the circumflex and coronary sinus against the annulus using cross-sectional imaging.",
+      "Compare focal calcium with extension into ventricular muscle or the leaflet base."
+    ],
+    "pitfall": "The schematic cannot establish individual calcium depth or a safe suture distance.",
+    "question": "Which competing hazards shape reconstruction?",
+    "answer": "Disturbing deep calcium risks groove disruption and circumflex injury. Retained calcium may impair anchoring or sealing.",
+    "sources": [
+      {
+        "title": "Surgical management of severe annular calcification",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11977495/"
+      },
+      {
+        "title": "Surgical anatomy of the atrioventricular valves",
+        "url": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2018.00080/full"
+      },
+      {
+        "title": "Circumflex proximity to the mitral annulus on multiplanar TOE",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12861329/"
+      }
+    ],
+    "anatomy": "The circumflex artery and coronary sinus course in the left atrioventricular groove. The artery often approaches the annulus most closely near P1 and the anterolateral commissure. Its separation from the hinge varies along the groove."
+  },
+  {
+    "group": "Minimal access",
+    "title": "Robotic mitral · camera axis",
+    "focus": "annm lab rspv ripv phr",
+    "steps": [
+      "Look towards the left atrium from the right hemithorax.",
+      "Identify the phrenic nerve on the pericardium and the right pulmonary venous entries behind it.",
+      "Compare the optical axis with the working angles of two instruments aimed at the annulus."
+    ],
+    "pitfall": "External arm separation does not guarantee unobstructed intracardiac movement.",
+    "question": "Why can a clear atriotomy view still give poor posterior exposure?",
+    "answer": "Atrial retraction can change the angle between the camera and the valve. The atrial wall may still obscure part of the posterior annulus.",
+    "sources": [
+      {
+        "title": "CTSNet · Robotic mitral orientation and ports",
+        "url": "https://www.ctsnet.org/article-video/patient-positioning-chest-marking-and-robotic-port-placement-robotic-mitral-valve-repair/"
+      },
+      {
+        "title": "Minimally invasive mitral repair · loop technique",
+        "url": "https://www.annalscts.com/article/view/2897/html"
+      }
+    ],
+    "anatomy": "The right phrenic nerve descends on the pericardium anterior to the lung root. Deeper in the field, the interatrial groove separates the right atrium from the left atrial wall near the right pulmonary veins."
+  },
+  {
+    "group": "Minimal access",
+    "title": "Mini-thoracotomy · transverse sinus",
+    "focus": "aot rpa svc laa",
+    "steps": [
+      "Identify the ascending aorta from the right and locate the SVC behind and lateral to it.",
+      "Trace the right pulmonary artery behind the ascending aorta.",
+      "Rotate towards the left appendage to understand what may be hidden beyond the aorta."
+    ],
+    "pitfall": "The near side of a clamp does not reveal the far side.",
+    "question": "Which structures should you look for on the far side of this view?",
+    "answer": "The right pulmonary artery and left atrial appendage are important neighbours of the transthoracic clamp trajectory.",
+    "sources": [
+      {
+        "title": "Safeguards and pitfalls in minimally invasive mitral surgery",
+        "url": "https://www.annalscts.com/article/view/2904/html"
+      },
+      {
+        "title": "Minimally invasive mitral surgery · video atlas",
+        "url": "https://www.annalscts.com/article/view/2898/html"
+      },
+      {
+        "title": "Minimally invasive mitral repair · loop technique",
+        "url": "https://www.annalscts.com/article/view/2897/html"
+      }
+    ],
+    "anatomy": "The transverse sinus runs behind the ascending aorta and pulmonary trunk, in front of the superior vena cava and above the left atrial roof. The right pulmonary artery crosses behind the ascending aorta above this passage."
+  },
+  {
+    "group": "Minimal access",
+    "title": "VATS · middle lobe hilum",
+    "focus": "rspv rpa bi rs4v rs5v rs4b rs5b rs4a rs5a",
+    "steps": [
+      "Identify the middle lobe venous tributaries from an anterior viewpoint.",
+      "Follow the lateral and medial bronchi back to the bronchus intermedius.",
+      "Rotate posteriorly and compare the segmental arteries with the airway."
+    ],
+    "pitfall": "Branch number and venous drainage vary. A middle lobe vein may join the inferior pulmonary vein, so position alone cannot identify its drainage territory.",
+    "question": "Why trace the bronchus back to its parent?",
+    "answer": "The lower lobe airway must remain distinct from the short middle lobe take-off.",
+    "sources": [
+      {
+        "title": "CTSNet · VATS middle lobectomy",
+        "url": "https://www.ctsnet.org/article-video/vats-right-middle-lobe-lobectomy/"
+      },
+      {
+        "title": "Uniportal middle lobectomy · hilar anatomy",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6783713/"
+      }
+    ],
+    "anatomy": "The middle lobe vein usually joins the right superior pulmonary vein anteriorly. The middle lobe bronchus branches from the bronchus intermedius and divides into lateral B4 and medial B5. The lower lobe bronchus continues beyond this take-off."
+  },
+  {
+    "group": "Minimal access",
+    "title": "Robotic lingulectomy · missing artery",
+    "focus": "lpa lspv ls4a ls5a thvml",
+    "steps": [
+      "Trace the interlobar pulmonary artery for expected lingular branches.",
+      "Compare a mediastinal lingular artery arising more proximally with the usual fissural pattern.",
+      "Check the relationship to the superior vein and review the bronchial branching separately."
+    ],
+    "pitfall": "A clear fissural field does not exclude a mediastinal artery.",
+    "question": "What does absence of a fissural lingular branch suggest?",
+    "answer": "Look for a separate proximal origin on multiplanar CT. The associated bronchial pattern may also vary.",
+    "sources": [
+      {
+        "title": "CTSNet · Robotic left upper lobectomy with variant lingular supply",
+        "url": "https://www.ctsnet.org/article-video/robotic-left-upper-lobectomy-aberrant-lingular-bronchus-and-mediastinal-lingular-artery/"
+      },
+      {
+        "title": "Thoracoscopic segmentectomy · Lingular arterial variants",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5949391/"
+      }
+    ],
+    "anatomy": "Superior and inferior lingular arteries (A4 and A5) can share a fissural trunk or arise separately. A mediastinal branch can pass anterior to the upper lobe bronchus and coexist with a fissural supply."
+  },
+  {
+    "group": "Congenital",
+    "title": "Superior sinus venosus defect",
+    "focus": "svc rspv rab svcj asdv",
+    "steps": [
+      "Locate the superior cavoatrial junction above the fossa ovalis.",
+      "Trace the right upper pulmonary venous route on CT or CMR and identify its actual connection.",
+      "Account for both the atrial communication and anomalous venous flow when explaining RV volume load."
+    ],
+    "pitfall": "The usual pulmonary vein in the atlas is a reference. Its insertion can differ in the defect.",
+    "question": "Why might a standard four-chamber cut miss the lesion?",
+    "answer": "The communication is high and posterior, near the caval entrance. Bicaval and cross-sectional views reveal the relationship.",
+    "sources": [
+      {
+        "title": "ESC · Adult congenital heart disease (2020)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32860028/"
+      },
+      {
+        "title": "Warden and modified Warden · early and late outcomes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10125258/"
+      },
+      {
+        "title": "Congenital Cardiac Anesthesia Society · Sinus venosus communications",
+        "url": "https://ccasociety.org/education/echoimage/asd-echo/"
+      }
+    ],
+    "anatomy": "The superior sinus venosus communication lies outside the oval fossa, near the junction of the superior vena cava and right atrium. Right upper pulmonary veins may connect to the cava above that junction. Their height affects the length of the redirected pathway."
+  },
+  {
+    "group": "Congenital",
+    "title": "Warden repair · two channels",
+    "focus": "svc rspv raa lab ias",
+    "steps": [
+      "Trace pulmonary venous blood from the caudal segment of the divided SVC through the baffled atrial communication into the left atrium.",
+      "Trace systemic venous return from the upper SVC to the right atrial appendage.",
+      "Inspect each pathway separately for narrowing on follow-up imaging."
+    ],
+    "pitfall": "An open systemic venous connection says nothing about the pulmonary venous baffle.",
+    "question": "What two obstructions are distinct after repair?",
+    "answer": "SVC–appendage stenosis affects systemic drainage. Baffle obstruction impedes pulmonary venous drainage.",
+    "sources": [
+      {
+        "title": "Warden and modified Warden · early and late outcomes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10125258/"
+      }
+    ],
+    "anatomy": "The caval division lies above the anomalous pulmonary venous entries. The cranial end carries systemic blood to the right appendage. The caudal segment receives pulmonary venous blood and leads into the baffle towards the left atrium."
+  },
+  {
+    "group": "Congenital",
+    "title": "Fallot · outlet septal malalignment",
+    "focus": "rvout pt cbtfo cbtfi cbtfa cbtfh",
+    "steps": [
+      "Identify anterior displacement of the outlet septum relative to the muscular septum.",
+      "Relate the subaortic defect to the overriding aorta and narrowed infundibulum.",
+      "Identify whether the posteroinferior defect margin is fibrous or muscular before inferring the likely conduction course."
+    ],
+    "pitfall": "The conduction relationship depends on the actual defect margins.",
+    "question": "Why inspect both valve and muscle in RV outflow assessment?",
+    "answer": "Infundibular narrowing and pulmonary valve or annular hypoplasia may coexist, with different implications for repair.",
+    "sources": [
+      {
+        "title": "Fallot morphology and surgical implications",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6580293/"
+      },
+      {
+        "title": "ESC · Adult congenital heart disease (2020)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32860028/"
+      }
+    ],
+    "anatomy": "Anterosuperior deviation of the outlet septum narrows the subpulmonary channel. With a perimembranous defect the conduction axis runs close to the posteroinferior margin. A muscular rim can separate the axis from the defect."
+  },
+  {
+    "group": "Congenital",
+    "title": "Fallot · crossing coronary",
+    "focus": "rvout rcap cbtfl cbtfi",
+    "steps": [
+      "In this variant, trace the anomalous left anterior descending artery from the right coronary artery towards the anterior interventricular groove.",
+      "View the crossing point in relation to the infundibulum and pulmonary annulus.",
+      "Compare this course with the area an anterior outflow incision would traverse."
+    ],
+    "pitfall": "Proximal origin alone cannot establish the hazardous segment.",
+    "question": "How does this change the operative anatomy?",
+    "answer": "An artery crossing the RV outflow may intersect the planned opening. Its course influences the route of relief and reconstruction.",
+    "sources": [
+      {
+        "title": "Fallot morphology and surgical implications",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6580293/"
+      },
+      {
+        "title": "Fallot · CT assessment of coronary courses",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7138870/"
+      }
+    ],
+    "anatomy": "In this variant, the left anterior descending artery arises from the right coronary artery and crosses the anterior infundibulum towards the interventricular groove. Its distance below the pulmonary annulus varies."
+  },
+  {
+    "group": "Congenital",
+    "title": "Coarctation · beyond the narrowing",
+    "focus": "arch lsa dta vcoa",
+    "steps": [
+      "Find the left subclavian origin and the adjacent isthmus.",
+      "Distinguish a short shelf from long-segment arch hypoplasia on sagittal imaging.",
+      "Review collateral routes and compare the repair region with the rest of the thoracic aorta."
+    ],
+    "pitfall": "Extensive collaterals may reduce a measured gradient despite important narrowing.",
+    "question": "Why image the whole aorta during surveillance?",
+    "answer": "Recurrent narrowing, aneurysmal change and associated aortopathy can affect different segments.",
+    "sources": [
+      {
+        "title": "ESC · Adult congenital heart disease (2020)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32860028/"
+      },
+      {
+        "title": "Coarctation in adults · anatomy and management",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428953/"
+      }
+    ],
+    "anatomy": "The typical narrowing is near the ductal insertion just beyond the left subclavian origin. Enlarged internal thoracic arteries can supply the descending aorta through connections between anterior and posterior intercostal arteries."
+  }
+]

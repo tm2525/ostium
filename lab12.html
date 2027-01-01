@@ -1,0 +1,23 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Ostium · Surgical workspace</title><link rel=icon href=ostium.svg><link rel=stylesheet href=lab12.css></head>
+<body><header><a href="./"><img src=ostium.svg width=32 height=32 alt="">Ostium</a><nav><a href="#toe/0">TOE planes</a><a href="#cases/0">Rehearsal</a><a href="#pair">Compare</a><a href="audit.html">Review</a></nav></header>
+<main><div id=picker><select aria-label="Study" id=topic></select><button id=prev aria-label="Previous study">←</button><button id=next aria-label="Next study">→</button></div>
+<div id=wait role=status>Preparing anatomy…</div>
+<div id=desk hidden><article>
+<div id=pairpanels class=panels><figure><figcaption id=left>01　/　Anatomy</figcaption><canvas id=body width=640 height=640 aria-label="Interactive 3D model"></canvas></figure>
+<figure><figcaption id=right>02　/　Section</figcaption><canvas id=plane width=640 height=640 aria-label="Cross section"></canvas></figure></div>
+<div class=buttons><select id=access aria-label="Model camera"><option>Anterior</option><option>Posterior</option><option>Superior</option><option>Right lateral scope</option><option>Left lateral scope</option><option>Right oblique scope</option></select><button id=smaller aria-label="Zoom out">−</button><button id=bigger aria-label="Zoom in">+</button><button id=home>Reset view</button><button id=solo>Isolate</button><button id=layout>Stack views</button><button id=names>Hide labels</button></div>
+<div id=probe class=sliders><label>Rotate plane <output id=angleText></output><input id=angle type=range min=0 max=180></label><label>Sweep <output id=levelText></output><input id=level type=range min=-40 max=40 value=0></label></div>
+<div id=edit hidden><div class=buttons><button id=orbit>Orbit</button><button id=pull>Retract</button><button id=split>Open slit</button><button id=undo>Undo</button><button id=restart>Restore anatomy</button></div>
+<div class=sliders><label>Tool radius<input id=radius type=range min=4 max=30 value=13></label><label>Reveal deeper surfaces<input id=cut type=range min=-60 max=100 value=100></label></div></div>
+<p id=hint></p><p id=feedback role=status></p><div id=chips></div></article>
+<aside id=notes></aside></div>
+<section id=compare hidden><small>Paired study　/　Local playback</small><h1>Before &amp; after repair</h1>
+<p>Use two approved, de-identified teaching videos. Remove identifiers from frames and metadata first. Nothing is uploaded. Both clips stay on this device.</p><div class=panels>
+<figure><figcaption>Before</figcaption><video id=before muted controls playsinline></video><input aria-label="Before video" type=file accept="video/*"></figure>
+<figure><figcaption>After</figcaption><video id=after muted controls playsinline></video><input aria-label="After video" type=file accept="video/*"></figure></div>
+<label>Linked position <output id=pct>0%</output><input id=pairtime type=range min=0 max=1000 value=0></label>
+<div class=buttons><button id=pairplay>Play together</button><button id=clear>Clear videos</button></div><p id=pairmsg role=status>Matches percentage of clip duration, not ECG phase. Use single cycles with the same starting phase for comparison.</p>
+<h2>Mitral repair review</h2><p>Before repair, map leaflet motion, jet origin and ventricular function. After repair, compare coaptation and residual jets, look for systolic anterior motion and LV outflow obstruction, and review the transmitral gradient in the context of heart rate and loading. Check ventricular function and new regional wall-motion abnormalities.</p>
+<div class=buttons><a href="skills.html#echo/2">P2 motion study ↗</a><a href="skills.html#pathology">Paired atlas models ↗</a><a href="audit.html">References ↗</a></div><div id=pairlinks></div></section>
+<footer><a href="skills.html">Skills lab · Suturing, TOE, pathology</a> · Educational simulations · Independent specialist review pending. No diagnosis, procedural guidance or patient-specific planning. <a href="README.md">Credits</a></footer>
+</main><script type=module src="lab12.mjs"></script></body></html>
