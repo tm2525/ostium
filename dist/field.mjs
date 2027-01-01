@@ -35,7 +35,7 @@ function side(){
  $('#steps').innerHTML=items.map((n,p)=>'<a class="'+(p===pos?'active':'')+'" href="'+at(p)+'"><em class="'+(read(review(p))?'done':'')+'">'+(read(review(p))?'✓':num(p))+'</em>'+e(n)+'</a>').join('')
  $('#steps .active').scrollIntoView({block:'nearest'})
  $('#prev').disabled=!pos;$('#forward').textContent=pos<items.length-1?'Next →':f?'Procedure →':'Topics →'
- $('#review').textContent=read(review(pos))?'✓ Reviewed':'Mark reviewed';$('#review').classList.toggle('on',!!read(review(pos)))
+ $('#review').textContent=read(review(pos))?'✓ Studied':'Mark studied';$('#review').classList.toggle('on',!!read(review(pos)))
  star()
 }
 function go(){
@@ -98,7 +98,7 @@ function render(){
  let codes=[...new Set([n.x,p.x].filter(Boolean).join(';').split(';').filter(x=>x&&!x.startsWith('w:')))]
  content=(f?.url?source([f.source,f.url]):'')+head+box('Geometry · '+name(id),provenance)+(f?.ref?source(['Dissection reading · PMC'+f.ref,'https://pmc.ncbi.nlm.nih.gov/articles/PMC'+f.ref+'/']):'')+'<h3>'+e(n.n)+'</h3>'+codes.map(x=>source([x])).join('')+'<h3>Step & procedure</h3>'+[...new Set(list.map(x=>source(x)))].join('')+fold('Textbook key',Object.values(refs).map(a=>para(a[1])).join(''))+line('atlas.html?op='+encodeURIComponent(t.n)+'&step='+(j+1)+'#operations','Full reference viewer')+para('Page locators refer to the source PDFs. Notes summarise techniques from different editions. Check current guidance and local practice.')+para('Models include adapted BodyParts3D geometry © Database Center for Life Science, CC BY 4.0, and constructed teaching geometry. Reveal projects hidden anatomy through tissue.')
  }
- article.innerHTML=(f&&tab!==4?line(href(i,j),'← '+t.n,s.n):'')+content+line('anatomy.html?case='+i+'&step='+j,'Open rehearsal tools')+'<footer>For supervised study only. Schematic anatomy and historical technique notes are not clinical guidance or patient-specific planning.</footer>'
+ article.innerHTML='<a class=minor href="audit.html#op/'+i+'/'+j+'">Education only · Clinical review pending ↗</a>'+(f&&tab!==4?line(href(i,j),'← '+t.n,s.n):'')+content+line('audit.html#node/'+id,'Review structure and evidence')+line('anatomy.html?case='+i+'&step='+j,'Open rehearsal tools')+'<footer>For supervised study only. Schematic anatomy and historical technique notes are not clinical guidance or patient-specific planning.</footer>'
  article.scrollTop=0;if(tab===4)toolsState()
  $('#tabs').innerHTML=['Anatomy','Technique','Risks','Sources','Explore'].map((x,k)=>'<button data-tab="'+k+'" class="'+(tab===k?'active':'')+'">'+x+'</button>').join('')
 }
