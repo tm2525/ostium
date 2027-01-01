@@ -1,0 +1,423 @@
+[
+ [
+  {
+   "title": "Five-chamber teaching segment · 02:24",
+   "url": "https://www.youtube.com/watch?v=XjiuatXqes0&t=144s",
+   "note": "Find the four-chamber plane with the LV outflow in view. Teaching video, not a verified standalone clinical loop."
+  },
+  {
+   "title": "Modified five-chamber image",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11497616/",
+   "note": "Figure 1A shows a modified cut in stress cardiomyopathy. Still image only."
+  },
+  {
+   "title": "Toronto · Doppler reference",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/TEE_spectral_lvot.html",
+   "note": "Related plane and spectral Doppler illustrations. Use as anatomical context only."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · ME 4C",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select ME 4C in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Before and after · papillary rupture",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9579726/",
+   "note": "Compare Video 1 (preoperative TOE) with Video 3 (postoperative TOE and TTE). Video 2 shows robotic repair. Case-level comparison, not a matched standard view."
+  },
+  {
+   "title": "Before and after · tricuspid replacement",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581605/",
+   "note": "Video 1 shows vegetations before replacement. Video 2 shows postoperative colour flow. Video 3 includes gastric and 3D perspectives. The planes vary."
+  },
+  {
+   "title": "EchoBasics · mid-position 0°",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the mid-position 0° video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · ME mitral commissural",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select ME mitral commissural in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Before and after · papillary rupture",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9579726/",
+   "note": "Compare Video 1 (preoperative TOE) with Video 3 (postoperative TOE and TTE). Video 2 shows robotic repair. Case-level comparison, not a matched standard view."
+  },
+  {
+   "title": "Before and after · edge-to-edge repair",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12371364/",
+   "note": "Video 2 pairs matching TOE planes around percutaneous repair. Compare residual flow and the reported gradient. Acquisition may differ from the selected view."
+  },
+  {
+   "title": "Before and after · neochordae",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11518925/",
+   "note": "Video 3 compares regurgitation before and after surgical reconstruction. A case comparison, not a view-specific cine."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · ME 2C",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select ME 2C in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Before and after · papillary rupture",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9579726/",
+   "note": "Compare Video 1 (preoperative TOE) with Video 3 (postoperative TOE and TTE). Video 2 shows robotic repair. Case-level comparison, not a matched standard view."
+  },
+  {
+   "title": "Before and after · edge-to-edge repair",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12371364/",
+   "note": "Video 2 pairs matching TOE planes around percutaneous repair. Compare residual flow and the reported gradient. Acquisition may differ from the selected view."
+  },
+  {
+   "title": "Before and after · neochordae",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11518925/",
+   "note": "Video 3 compares regurgitation before and after surgical reconstruction. A case comparison, not a view-specific cine."
+  },
+  {
+   "title": "EchoBasics · mid-position 90° left",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the mid-position 90° left video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · ME LAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select ME LAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Before and after · papillary rupture",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9579726/",
+   "note": "Compare Video 1 (preoperative TOE) with Video 3 (postoperative TOE and TTE). Video 2 shows robotic repair. Case-level comparison, not a matched standard view."
+  },
+  {
+   "title": "Before and after · edge-to-edge repair",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12371364/",
+   "note": "Video 2 pairs matching TOE planes around percutaneous repair. Compare residual flow and the reported gradient. Acquisition may differ from the selected view."
+  },
+  {
+   "title": "Before and after · neochordae",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11518925/",
+   "note": "Video 3 compares regurgitation before and after surgical reconstruction. A case comparison, not a view-specific cine."
+  },
+  {
+   "title": "EchoBasics · mid-position 120°",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the mid-position 120° video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · ME AV LAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select ME AV LAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Bicuspid repair and reimplantation",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12237869/",
+   "note": "Review the preoperative assessment in Video 1 and surgical inspection in Video 2. The operation is shown in stages, not as a matched cine pair."
+  },
+  {
+   "title": "EchoBasics · mid-position 120°",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the mid-position 120° video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · ME ascending aorta LAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select ME ascending aorta LAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · ME ascending aorta SAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select ME ascending aorta SAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "EchoBasics · great vessels 0°",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the great vessels 0° video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Right superior pulmonary vein · Video 1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5623213/",
+   "note": "Colour flow in a compressed vessel. A pathology example rather than a complete survey of normal right pulmonary veins."
+  },
+  {
+   "title": "Toronto · Doppler reference",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/TEE_spectral_pulmonaryVeins.html",
+   "note": "Related plane and spectral Doppler illustrations. Use as anatomical context only."
+  },
+  {
+   "title": "EchoBasics · mid-position 90° further right",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the mid-position 90° further right video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · ME AV SAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select ME AV SAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Bicuspid repair and reimplantation",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12237869/",
+   "note": "Review the preoperative assessment in Video 1 and surgical inspection in Video 2. The operation is shown in stages, not as a matched cine pair."
+  },
+  {
+   "title": "EchoBasics · aortic valve 40–50°",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the aortic valve 40–50° video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · ME RV inflow–outflow",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select ME RV inflow–outflow in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Before and after · tricuspid replacement",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581605/",
+   "note": "Video 1 shows vegetations before replacement. Video 2 shows postoperative colour flow. Video 3 includes gastric and 3D perspectives. The planes vary."
+  }
+ ],
+ [
+  {
+   "title": "Tricuspid valve-in-valve · Video 1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9830461/",
+   "note": "In the appendix, find the modified bicaval reference view in the paired X-plane recording. This is a prosthesis."
+  },
+  {
+   "title": "Before and after · tricuspid replacement",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581605/",
+   "note": "Video 1 shows vegetations before replacement. Video 2 shows postoperative colour flow. Video 3 includes gastric and 3D perspectives. The planes vary."
+  },
+  {
+   "title": "Toronto · Doppler reference",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/TEE_spectral_tricuspidValve.html",
+   "note": "Related plane and spectral Doppler illustrations. Use as anatomical context only."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · ME bicaval",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select ME bicaval in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Before and after · tricuspid replacement",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581605/",
+   "note": "Video 1 shows vegetations before replacement. Video 2 shows postoperative colour flow. Video 3 includes gastric and 3D perspectives. The planes vary."
+  },
+  {
+   "title": "EchoBasics · mid-position 90° right",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the mid-position 90° right video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Anomalous venous return · Videos 1–2",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6683225/",
+   "note": "Trace both left pulmonary veins to the coronary sinus in Video 2. The exact longitudinal acquisition angle is unconfirmed."
+  },
+  {
+   "title": "Toronto · Doppler reference",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/TEE_spectral_pulmonaryVeins.html",
+   "note": "Related plane and spectral Doppler illustrations. Use as anatomical context only."
+  }
+ ],
+ [
+  {
+   "title": "Appendage thrombus · Video 1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13554883/",
+   "note": "In the appendix, review the layered thrombus before appendage occlusion. A pathology example."
+  },
+  {
+   "title": "Toronto · Doppler reference",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/TEE_spectral_leftAtrialAppendage.html",
+   "note": "Related plane and spectral Doppler illustrations. Use as anatomical context only."
+  },
+  {
+   "title": "EchoBasics · mid-position 90° left",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the mid-position 90° left video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · TG basal SAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select TG basal SAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Before and after · papillary rupture",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9579726/",
+   "note": "Compare Video 1 (preoperative TOE) with Video 3 (postoperative TOE and TTE). Video 2 shows robotic repair. Case-level comparison, not a matched standard view."
+  },
+  {
+   "title": "Before and after · edge-to-edge repair",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12371364/",
+   "note": "Video 2 pairs matching TOE planes around percutaneous repair. Compare residual flow and the reported gradient. Acquisition may differ from the selected view."
+  },
+  {
+   "title": "Before and after · neochordae",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11518925/",
+   "note": "Video 3 compares regurgitation before and after surgical reconstruction. A case comparison, not a view-specific cine."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · TG mid SAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select TG mid SAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "EchoBasics · gastric short axis 0°",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the gastric short axis 0° video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Apical short axis · Figure 2B",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11497616/",
+   "note": "Compare mid and apical levels in stress cardiomyopathy. Stills only. No free standalone clinical cine verified."
+  },
+  {
+   "title": "McGraw Hill · Video 09-13",
+   "url": "https://accessanesthesiology.mhmedical.com/MultimediaResourceList.aspx",
+   "note": "Search the catalogue for 18365050. Apical SAX in pulmonary hypertension. Institutional access may be required."
+  }
+ ],
+ [
+  {
+   "title": "Tricuspid replacement · Video 3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581605/",
+   "note": "Compare the transgastric basal short axis and RV inflow cuts of a replacement valve, followed by 3D imaging."
+  },
+  {
+   "title": "Toronto · Doppler reference",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/TEE_spectral_tricuspidValve.html",
+   "note": "Related plane and spectral Doppler illustrations. Use as anatomical context only."
+  }
+ ],
+ [
+  {
+   "title": "Mirror anatomy · Figure and clip 11",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5686927/",
+   "note": "Transgastric RV inflow–outflow in dextrocardia with situs inversus. Screen orientation differs from usual anatomy."
+  },
+  {
+   "title": "Toronto · Doppler reference",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/TEE_spectral_pulmonaryValve.html",
+   "note": "Related plane and spectral Doppler illustrations. Use as anatomical context only."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · Deep TG",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select Deep TG in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Bicuspid repair and reimplantation",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12237869/",
+   "note": "Review the preoperative assessment in Video 1 and surgical inspection in Video 2. The operation is shown in stages, not as a matched cine pair."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · TG 2C",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select TG 2C in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Before and after · papillary rupture",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9579726/",
+   "note": "Compare Video 1 (preoperative TOE) with Video 3 (postoperative TOE and TTE). Video 2 shows robotic repair. Case-level comparison, not a matched standard view."
+  },
+  {
+   "title": "EchoBasics · gastric long axis 90°",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the gastric long axis 90° video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · TG RV inflow",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select TG RV inflow in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Before and after · tricuspid replacement",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581605/",
+   "note": "Video 1 shows vegetations before replacement. Video 2 shows postoperative colour flow. Video 3 includes gastric and 3D perspectives. The planes vary."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · TG LAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select TG LAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "Before and after · papillary rupture",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9579726/",
+   "note": "Compare Video 1 (preoperative TOE) with Video 3 (postoperative TOE and TTE). Video 2 shows robotic repair. Case-level comparison, not a matched standard view."
+  },
+  {
+   "title": "Bicuspid repair and reimplantation",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12237869/",
+   "note": "Review the preoperative assessment in Video 1 and surgical inspection in Video 2. The operation is shown in stages, not as a matched cine pair."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · Descending aorta SAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select Descending aorta SAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  },
+  {
+   "title": "EchoBasics · dorsal pullback 0°",
+   "url": "https://www.echobasics.de/tee-en.html",
+   "note": "Scroll to the dorsal pullback 0° video beside its orientation diagram. The cut may differ from this preset."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · Descending aorta LAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select Descending aorta LAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · UE arch LAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select UE arch LAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  }
+ ],
+ [
+  {
+   "title": "Toronto · UE arch SAX",
+   "url": "https://pie.med.utoronto.ca/TEE/TEE_content/assets/applications/standardViewsHTML5/TEE-HTML5-SV/index.html",
+   "note": "Select UE arch SAX in the View menu. Compare the cine loop with the cut surface on the rotatable heart."
+  }
+ ]
+]
