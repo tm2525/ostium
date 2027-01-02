@@ -7,7 +7,7 @@ const read=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{}},write=(k,
 let timer
 function toast(x){clearTimeout(timer);$('#toast').textContent=x;timer=setTimeout(()=>$('#toast').textContent='',2000)}
 const dlg=$('dialog'),article=$('article'),res=$('#results')
-const get=f=>fetch(f+'.json').then(r=>r.json())
+const get=f=>fetch(f+'.json?v=12.1').then(r=>r.json())
 const [{tours,files},{nodes:all},opd,tour,refs]=await Promise.all(['recipes','data/nodes','data/opd','tour','source-key'].map(get)).catch(err=>{$('#loading').innerHTML='Atlas unavailable · <a href="./">Retry</a> or <a href="plates.html">open plates</a>';throw err})
 const cases=build(await get('operative')),first=fields.length
 fields.push(...cases);$('#fields b').textContent=fields.length
