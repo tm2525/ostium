@@ -81,7 +81,7 @@ const card=([,org,title,url,note])=>'<div class=item><small>'+esc(org)+'</small>
 async function start(){
  $('#guides').innerHTML=guides.map(card).join('')
  const files=['recipes','tour','data/opd','toe','source-key','operative-cards','cine-links','data/nodes']
- const all=indexRecords(...await Promise.all(files.map(async f=>{let r=await fetch(f+'.json');if(!r.ok)throw Error(f);return r.json()})))
+ const all=indexRecords(...await Promise.all(files.map(async f=>{let r=await fetch(f+'.json?v=12.1');if(!r.ok)throw Error(f);return r.json()})))
  const key='ostium-audit-v12',statuses=['Unreviewed','Author checked','Reviewer checked','Needs correction']
  let saved={},selected=location.hash.slice(1),rows=[],limit=50
  try{saved=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{}

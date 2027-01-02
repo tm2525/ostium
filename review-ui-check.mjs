@@ -5,7 +5,7 @@ const get=id=>dom[id]??={style:{},value:'',before(){},after(){},scrollIntoView()
 globalThis.document={querySelector:get,createElement:get}
 globalThis.history={replaceState(){}}
 globalThis.location={hash:'#op/0/7'}
-globalThis.fetch=async url=>({ok:true,json:()=>JSON.parse(fs.readFileSync('dist/'+url))})
+globalThis.fetch=async url=>({ok:true,json:()=>JSON.parse(fs.readFileSync('dist/'+url.split('?')[0]))})
 globalThis.localStorage={getItem:()=>JSON.stringify(cache),setItem:(key,x)=>cache=JSON.parse(x)}
 cache['op/0/7']={status:'Reviewer checked',notes:'old notes'}
 await import('./dist/audit.mjs')
